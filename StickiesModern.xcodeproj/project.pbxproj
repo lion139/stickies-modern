@@ -1,0 +1,286 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		CFABDBA5413E4EF9BFEBF29A /* StickiesModernApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CDA0477DCC84CA1B97EA2BD /* StickiesModernApp.swift */; };
+		A902063BF62F474388AE88AB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1C403A744C4BF0AEFB99A1 /* Models.swift */; };
+		D700C2A1F41248D080698BFB /* NoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 912AF43B029E4A64B5854E62 /* NoteStore.swift */; };
+		502D041188EF4FBB9069A30B /* PremiumGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58D6022E1BC24A118DD3E62A /* PremiumGate.swift */; };
+		05AD23F69B9744149AF04FDE /* PencilKitCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49E4797AB234C0BB3B8E58F /* PencilKitCanvas.swift */; };
+		3D97B8039F834F33AE228122 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF5C8C9331E7406B91947F9B /* ContentView.swift */; };
+		7E0BE9FBE721406FBDAB28E1 /* NoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3784FB0812446C99A897AED /* NoteEditorView.swift */; };
+		F150A9F46025492893ADB95F /* GroupManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A1A3CB9019E43059CDAE12E /* GroupManagerView.swift */; };
+		7497999395AA4DA38A6C4D36 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0356D7692F2415FB228AD91 /* Assets.xcassets */; };
+		C6006AD06A08496291A5CA85 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DAB98E905968418FA88D3519 /* Preview Assets.xcassets */; };
+		D6B0AD99F515192663A54359 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D47F18CFDFAC464FA2BAD104 /* Localizable.strings */; };
+		8F1A2B3C4D5E4A6B8C9D0E11 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F1A2B3C4D5E4A6B8C9D0E12 /* Speech.framework */; };
+		8F1A2B3C4D5E4A6B8C9D0E13 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F1A2B3C4D5E4A6B8C9D0E14 /* AVFoundation.framework */; };
+
+		5CDA0477DCC84CA1B97EA2BD /* StickiesModernApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickiesModernApp.swift; sourceTree = "<group>"; };
+		0F1C403A744C4BF0AEFB99A1 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		912AF43B029E4A64B5854E62 /* NoteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteStore.swift; sourceTree = "<group>"; };
+		58D6022E1BC24A118DD3E62A /* PremiumGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumGate.swift; sourceTree = "<group>"; };
+		D49E4797AB234C0BB3B8E58F /* PencilKitCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilKitCanvas.swift; sourceTree = "<group>"; };
+		FF5C8C9331E7406B91947F9B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D3784FB0812446C99A897AED /* NoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteEditorView.swift; sourceTree = "<group>"; };
+		9A1A3CB9019E43059CDAE12E /* GroupManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupManagerView.swift; sourceTree = "<group>"; };
+		A0356D7692F2415FB228AD91 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DAB98E905968418FA88D3519 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D47F18CFDFAC464FA2BAD104 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = zh-Hans.lproj/Localizable.strings; sourceTree = "<group>"; };
+		CCBAFC7FB5CE4FFAB3BEDA98 /* StickiesModern.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StickiesModern.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F1A2B3C4D5E4A6B8C9D0E12 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
+		8F1A2B3C4D5E4A6B8C9D0E14 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+
+		08BE7F453E2A4191AA35D849 /* StickiesModern */ = {
+			isa = PBXGroup;
+			children = (
+				5CDA0477DCC84CA1B97EA2BD /* StickiesModernApp.swift */,
+				0F1C403A744C4BF0AEFB99A1 /* Models.swift */,
+				912AF43B029E4A64B5854E62 /* NoteStore.swift */,
+				58D6022E1BC24A118DD3E62A /* PremiumGate.swift */,
+				D49E4797AB234C0BB3B8E58F /* PencilKitCanvas.swift */,
+				FF5C8C9331E7406B91947F9B /* ContentView.swift */,
+				D3784FB0812446C99A897AED /* NoteEditorView.swift */,
+				9A1A3CB9019E43059CDAE12E /* GroupManagerView.swift */,
+				A0356D7692F2415FB228AD91 /* Assets.xcassets */,
+				DAB98E905968418FA88D3519 /* Preview Assets.xcassets */,
+				D47F18CFDFAC464FA2BAD104 /* Localizable.strings */,
+			);
+			path = StickiesModern;
+			sourceTree = "<group>";
+		};
+		A494570761DA4B0CB55EB3E9 = {
+			isa = PBXGroup;
+			children = (
+				08BE7F453E2A4191AA35D849 /* StickiesModern */,
+				5770E1F9B1CB4A49A4EA4E17 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5770E1F9B1CB4A49A4EA4E17 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CCBAFC7FB5CE4FFAB3BEDA98 /* StickiesModern.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		44B3D362243E4017BD41FC49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFABDBA5413E4EF9BFEBF29A /* StickiesModernApp.swift in Sources */,
+				A902063BF62F474388AE88AB /* Models.swift in Sources */,
+				D700C2A1F41248D080698BFB /* NoteStore.swift in Sources */,
+				502D041188EF4FBB9069A30B /* PremiumGate.swift in Sources */,
+				05AD23F69B9744149AF04FDE /* PencilKitCanvas.swift in Sources */,
+				3D97B8039F834F33AE228122 /* ContentView.swift in Sources */,
+				7E0BE9FBE721406FBDAB28E1 /* NoteEditorView.swift in Sources */,
+				F150A9F46025492893ADB95F /* GroupManagerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FDDDAC2B99E042D2B6DE78E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7497999395AA4DA38A6C4D36 /* Assets.xcassets in Resources */,
+				C6006AD06A08496291A5CA85 /* Preview Assets.xcassets in Resources */,
+				D6B0AD99F515192663A54359 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB143E4096B0420EB97229F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F1A2B3C4D5E4A6B8C9D0E11 /* Speech.framework in Frameworks */,
+				8F1A2B3C4D5E4A6B8C9D0E13 /* AVFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45FCA3B54C8B4BE8A5294252 /* StickiesModern */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BA92465AA994FCE828AC0DE /* Build configuration list for PBXNativeTarget "StickiesModern" */;
+			buildPhases = (
+				44B3D362243E4017BD41FC49 /* Sources */,
+				BB143E4096B0420EB97229F8 /* Frameworks */,
+				FDDDAC2B99E042D2B6DE78E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StickiesModern;
+			productName = StickiesModern;
+			productReference = CCBAFC7FB5CE4FFAB3BEDA98 /* StickiesModern.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6A860B2D664D4FCFB2010C04 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					45FCA3B54C8B4BE8A5294252 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 530DCFE3F94641F5ABF73F65 /* Build configuration list for PBXProject "StickiesModern" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				zh-Hans,
+				Base,
+			);
+			mainGroup = A494570761DA4B0CB55EB3E9;
+			productRefGroup = 5770E1F9B1CB4A49A4EA4E17 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				45FCA3B54C8B4BE8A5294252 /* StickiesModern */,
+			);
+		};
+		309422C0407F48A3957535A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yli.stickiesmodern;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.8;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		63724880E0A24ACEB7796C23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yli.stickiesmodern;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.8;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F5B1B80C70FD4AEC87E5FB67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "手写便签 Modern";
+				INFOPLIST_KEY_CFBundleLocalizations = (en, zh-Hans);
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "插入地点时需要获取当前位置，只在你点插入地点时使用。";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍照或录像时需要使用相机，只在你点拍照时使用。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "录音时需要使用麦克风，只在你点录音时使用。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "语音输入时需要识别语音，只在你按住语音输入按钮时使用。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "从相册选照片或视频时需要读取相册，只在你点相册时使用。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "保存便签图片到相册时需要写入相册，只在你分享保存时使用。";
+				INFOPLIST_KEY_LSApplicationQueriesSchemes = (
+					iosamap,
+				);
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yli.stickiesmodern;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.8;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B54CADB93C164B96B64ABC4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "手写便签 Modern";
+				INFOPLIST_KEY_CFBundleLocalizations = (en, zh-Hans);
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "插入地点时需要获取当前位置，只在你点插入地点时使用。";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍照或录像时需要使用相机，只在你点拍照时使用。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "录音时需要使用麦克风，只在你点录音时使用。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "语音输入时需要识别语音，只在你按住语音输入按钮时使用。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "从相册选照片或视频时需要读取相册，只在你点相册时使用。";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "保存便签图片到相册时需要写入相册，只在你分享保存时使用。";
+				INFOPLIST_KEY_LSApplicationQueriesSchemes = (
+					iosamap,
+				);
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yli.stickiesmodern;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.8;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		530DCFE3F94641F5ABF73F65 /* Build configuration list for PBXProject "StickiesModern" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				309422C0407F48A3957535A3 /* Debug */,
+				63724880E0A24ACEB7796C23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BA92465AA994FCE828AC0DE /* Build configuration list for PBXNativeTarget "StickiesModern" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5B1B80C70FD4AEC87E5FB67 /* Debug */,
+				B54CADB93C164B96B64ABC4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 6A860B2D664D4FCFB2010C04 /* Project object */;
+}
