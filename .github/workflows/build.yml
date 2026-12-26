@@ -33,7 +33,7 @@ jobs:
           PY
       - name: Build unsigned
         run: |
-          xcodebuild -project StickiesModern.xcodeproj -target StickiesModern \
+          xcodebuild -project StickiesModern.xcodeproj -scheme StickiesModern \
             -configuration Release -sdk iphoneos \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
