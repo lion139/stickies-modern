@@ -8,36 +8,13 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
-      - name: Generate placeholder app icons (PNGs are not in repo)
-        run: |
-          python3 - <<'PY'
-          import json, os, struct, zlib
-          base = "StickiesModern/Assets.xcassets/AppIcon.appiconset"
-          data = json.load(open(os.path.join(base, "Contents.json")))
-          def png(path, size):
-              raw = b"".join(b"\x00" + b"\xf2\xed\xe6\xff" * size for _ in range(size))
-              def chunk(t, d):
-                  c = struct.pack(">I", len(d)) + t + d
-                  return c + struct.pack(">I", zlib.crc32(t + d) & 0xffffffff)
-              ihdr = struct.pack(">IIBBBBB", size, size, 8, 6, 0, 0, 0)
-              open(path, "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) +
-                  chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
-          for img in data["images"]:
-              fn = img.get("filename")
-              if not fn:
-                  continue
-              pt = float(img["size"].split("x")[0])
-              scale = int(img["scale"].rstrip("x"))
-              png(os.path.join(base, fn), int(pt * scale))
-          print("icons generated")
-          PY
       - name: Build unsigned
         run: |
           xcodebuild -project StickiesModern.xcodeproj -scheme StickiesModern \
             -configuration Release -sdk iphoneos \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
-            build
+            CODE_SIGN_IDENTITY=""
       - name: Package IPA
         run: |
           APP=$(find build -name 'StickiesModern.app' -path '*Release-iphoneos*' | head -1)
